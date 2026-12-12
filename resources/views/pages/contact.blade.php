@@ -42,7 +42,7 @@
 
             <div class="contact-detail">
                 <span>EMAIL</span>
-                <a href="mailto:your-email@example.com">
+               <a href="mailto:gaurav.kmkhg123@gmail.com">
                     gaurav.kmkhg123@gmail.com
                 </a>
             </div>
