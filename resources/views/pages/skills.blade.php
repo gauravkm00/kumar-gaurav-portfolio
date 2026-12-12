@@ -1,4 +1,3 @@
-
 @extends('layouts.app')
 
 @section('title', 'My Skills | Kumar Gaurav')
@@ -62,6 +61,13 @@
             <h2>MySQL</h2>
             <p>Managing and organizing relational database information.</p>
             <span class="skill-tag">Database</span>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">07</span>
+            <h2>Python</h2>
+            <p>Writing programs, solving problems and exploring automation and AI fundamentals.</p>
+            <span class="skill-tag">Programming</span>
         </div>
 
     </div>
