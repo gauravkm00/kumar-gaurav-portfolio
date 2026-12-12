@@ -3,7 +3,7 @@
 @section('title', 'About Me | Kumar Gaurav')
 
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('css/about.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 @endpush
 
 @section('content')
@@ -30,7 +30,7 @@
     <section class="about-content">
 
         <div class="about-image">
-            <img src="{{ asset('images/profile.jpg') }}"
+            <img src="{{ asset('images/profile_x.jpg') }}"
                  alt="Kumar Gaurav - Web Developer">
         </div>
 

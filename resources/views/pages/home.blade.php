@@ -43,7 +43,7 @@
     <div class="hero-image">
 
         <div class="image-frame">
-            <img src="{{ asset('images/profile_f.jpg') }}"
+            <img src="{{ asset('images/profile_f1.jpg') }}"
                  alt="Kumar Gaurav">
         </div>
 
